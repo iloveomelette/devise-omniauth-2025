@@ -1,0 +1,50 @@
+# Git
+.git
+.gitignore
+
+# Logs
+log/*
+*.log
+
+# Temporary files
+tmp/*
+*.tmp
+*.swp
+*.swo
+*~
+
+# Node modules
+node_modules/
+bower_components/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+
+# Test coverage
+coverage/
+
+# Documentation
+README.md
+doc/
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+
+# Storage
+storage/*
+public/uploads/*
+
+# Credentials
+config/master.key
+config/credentials/*.key
